@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:story_stack/presentation/core/router.dart';
 import 'package:story_stack/presentation/core/style/colors.dart';
-import 'package:story_stack/presentation/core/style/text_styles.dart';
 
 void main() {
   runApp(const MyApp());
@@ -18,11 +18,8 @@ class MyApp extends StatelessWidget {
         fontFamily: 'Doto',
         scaffoldBackgroundColor: AppColors.backgroundColor,
       ),
-      home: Scaffold(
-        body: Center(
-          child: Text('hi (i wanna be)', style: AppTextStyles.titleTextStyle),
-        ),
-      ),
+      initialRoute: AppRouter.launchScreen,
+      onGenerateRoute: AppRouter.generateRoute,
     );
   }
 }
